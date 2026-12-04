@@ -1,45 +1,65 @@
 # soc-analyst-portfolio
 My cybersecurity learning journey - SOC Level 1 | TryHackMe.
 
-# Analista de Segurança Júnior - Introdução
 
-## Informações do Laboratório
+# 🛡️ Portfólio SOC Analyst
 
-- Plataforma: TryHackMe
-- Trilha: SOC Level 1
-- Categoria: Security Operations Center (SOC)
-- Nível: Iniciante
-- Status: Concluído
+## Sobre mim
 
-## 1. Objetivo
+Sou Pedro Renato Nunes Junior Consalter estudante de Cybersecurity, desenvolvendo
+conhecimentos para atuar profissionalmente como
+Analista de Segurança SOC.
 
-Vivenciar a rotina de um Analista de Segurança Júnior
-e conhecer suas principais responsabilidades dentro
-de um Security Operations Center (SOC).
+Este repositório documenta minha jornada de
+aprendizado, experiências práticas e evolução
+na área de Segurança da Informação.
 
-## 2. O que estudei
+## Objetivo profissional
 
-- Introdução à função de um analista de segurança.
-- Rotina de trabalho em um SOC.
-- Responsabilidades de um profissional júnior.
-- Importância do monitoramento de segurança.
+Desenvolver competências técnicas em:
 
-## 3. Conhecimentos adquiridos
+- Security Operations Center (SOC)
+- Blue Team
+- Monitoramento de segurança
+- Análise de incidentes
+- Threat Detection
+- Network Security
+- Incident Response
 
-Nesta atividade, tive meu primeiro contato com a
-atuação profissional de um analista de segurança.
+## Plataforma de estudos
 
-Compreendi a importância das operações de segurança
-e do papel do analista na identificação e no
-acompanhamento de possíveis incidentes.
+**TryHackMe**
 
+Trilha atual: SOC Level 1
 
-## 4. Conclusão
+## Progresso no TryHackMe
 
-Esta foi uma das minhas primeiras etapas na
-construção de conhecimentos em Cybersecurity,
-com foco na carreira de Analista SOC.
+| Laboratório | Status |
+|---|---|
+| Analista de Segurança Júnior - Introdução | Concluído |
+| Função SOC na Equipe Azul | Concluído |
 
-## Referências
+## Conhecimentos em desenvolvimento
 
-- TryHackMe: https://tryhackme.com/
+- Fundamentos de Cybersecurity
+- Operações SOC
+- Defesa cibernética
+- Análise de ameaças
+- Investigação de incidentes
+
+## Organização
+
+- `TryHackMe/` - Documentação dos laboratórios.
+- `Knowledge-Base/` - Base de conhecimentos.
+- `Progress/` - Histórico de evolução.
+
+## Minha jornada
+
+Este portfólio será atualizado continuamente
+conforme avanço nos estudos e desenvolvo
+novas habilidades em Cybersecurity.
+
+---
+
+**Objetivo:** Evoluir profissionalmente para atuar
+como Analista de Segurança SOC.
