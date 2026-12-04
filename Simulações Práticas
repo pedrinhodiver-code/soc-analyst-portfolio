@@ -1,0 +1,40 @@
+
+## Simulação prática — Análise de alertas de autenticação
+
+### Cenário
+
+O sistema de monitoramento identificou
+várias tentativas malsucedidas de login
+em uma conta corporativa.
+
+### Minha decisão como Analista SOC Nível 1
+
+Minha primeira ação seria investigar os registros
+de autenticação para identificar a origem,
+os horários e a frequência das tentativas.
+
+### Meu raciocínio
+
+É necessário analisar as evidências para
+determinar se a atividade representa um
+comportamento legítimo ou uma possível
+tentativa de acesso não autorizado.
+
+Após a investigação, o alerta deverá ser
+classificado conforme os critérios de severidade
+da organização.
+
+Caso sejam identificadas evidências de uma
+atividade maliciosa, devo documentar as
+descobertas e encaminhar o caso à equipe
+responsável, seguindo os procedimentos
+de resposta a incidentes.
+
+### Conhecimentos desenvolvidos
+
+- Análise de registros de autenticação.
+- Identificação de atividades suspeitas.
+- Diferenciação entre falsos positivos
+  e verdadeiros positivos.
+- Classificação de severidade.
+- Comunicação e encaminhamento de incidentes.
