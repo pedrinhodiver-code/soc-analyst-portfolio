@@ -6,7 +6,7 @@ My cybersecurity learning journey - SOC Level 1 | TryHackMe.
 
 ## Sobre mim
 
-Sou Pedro Renato Nunes Junior Consalter estudante de Cybersecurity, desenvolvendo
+Sou Pedro Consalter, estudante de Cybersecurity, desenvolvendo
 conhecimentos para atuar profissionalmente como
 Analista de Segurança SOC.
 
